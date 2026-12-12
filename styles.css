@@ -190,7 +190,7 @@ a { color: inherit; text-decoration: none; }
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 12px;
+  gap: 10px;
   width: min(1200px, calc(100vw - 96px));
   height: 270px;
   padding: 35px 15px 70px;
@@ -201,7 +201,7 @@ a { color: inherit; text-decoration: none; }
 
 .stage-card {
   position: relative;
-  flex: 0 1 145px;
+  flex: 1 1 0;
   min-width: 0;
   height: 165px;
   overflow: hidden;
@@ -342,17 +342,20 @@ a { color: inherit; text-decoration: none; }
   background: #f9fbfc;
 }
 
-.stage-card:nth-child(1) { transform: translateY(35px) rotateZ(-15deg) rotateY(18deg); }
-.stage-card:nth-child(2) { transform: translateY(18px) rotateZ(-10deg) rotateY(12deg); }
-.stage-card:nth-child(3) { transform: translateY(5px) rotateZ(-5deg) rotateY(6deg); }
+.stage-card:nth-child(1) { transform: translateY(42px) rotateZ(-15deg) rotateY(18deg); }
+.stage-card:nth-child(2) { transform: translateY(26px) rotateZ(-10deg) rotateY(12deg); }
+.stage-card:nth-child(3) { transform: translateY(10px) rotateZ(-5deg) rotateY(6deg); }
 .stage-card:nth-child(4) {
   z-index: 3;
-  transform: translateY(-5px) rotateZ(0deg) scale(1.06);
+  transform: translateY(-8px) rotateZ(-2.5deg) rotateY(3deg) scale(1.04);
 }
-.stage-card:nth-child(5) { transform: translateY(-5px) rotateZ(5deg) rotateY(-6deg); }
-.stage-card:nth-child(6) { transform: translateY(18px) rotateZ(10deg) rotateY(-12deg); }
-.stage-card:nth-child(7) { transform: translateY(28px) rotateZ(13deg) rotateY(-15deg); }
-.stage-card:nth-child(8) { transform: translateY(35px) rotateZ(15deg) rotateY(-18deg); }
+.stage-card:nth-child(5) {
+  z-index: 3;
+  transform: translateY(-8px) rotateZ(2.5deg) rotateY(-3deg) scale(1.04);
+}
+.stage-card:nth-child(6) { transform: translateY(10px) rotateZ(5deg) rotateY(-6deg); }
+.stage-card:nth-child(7) { transform: translateY(26px) rotateZ(10deg) rotateY(-12deg); }
+.stage-card:nth-child(8) { transform: translateY(42px) rotateZ(15deg) rotateY(-18deg); }
 .stage-card:hover {
   z-index: 10;
   transform: translateY(-15px) scale(1.08);
@@ -628,7 +631,34 @@ footer { border-top: 1px solid #edf0f0; }
 footer .brand { color: #176f96; }
 footer p { color: #92999a; font-size: 12px; }
 
-@media (max-width: 900px) {
+@media (max-width: 1100px) {
+  .hero { min-height: 820px; }
+  .product-stage {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-rows: repeat(2, 142px);
+    align-content: center;
+    justify-items: center;
+    gap: 8px;
+    width: calc(100vw - 48px);
+    height: 380px;
+    padding: 20px 10px 68px;
+  }
+  .stage-card {
+    width: 100%;
+    max-width: 180px;
+    height: 136px;
+    justify-self: center;
+  }
+  .stage-card:nth-child(1),
+  .stage-card:nth-child(5) { transform: translateY(14px) rotateZ(-8deg) rotateY(10deg); }
+  .stage-card:nth-child(2),
+  .stage-card:nth-child(6) { z-index: 3; transform: translateY(-8px) rotateZ(-3deg) rotateY(4deg); }
+  .stage-card:nth-child(3),
+  .stage-card:nth-child(7) { z-index: 3; transform: translateY(-8px) rotateZ(3deg) rotateY(-4deg); }
+  .stage-card:nth-child(4),
+  .stage-card:nth-child(8) { transform: translateY(14px) rotateZ(8deg) rotateY(-10deg); }
+
   .nav { grid-template-columns: 1fr auto; }
   .nav-links {
     position: absolute;
@@ -654,15 +684,12 @@ footer p { color: #92999a; font-size: 12px; }
   }
   .menu-toggle span { width: 16px; height: 1px; background: white; }
   .hero-copy { padding-top: 50px; }
-  .product-stage { width: calc(100vw - 48px); }
-  .stage-card:nth-child(1),
-  .stage-card:nth-child(8) { display: none; }
   .section-heading { grid-template-columns: 1fr 300px; }
 }
 
 @media (max-width: 640px) {
   .container { width: min(100% - 32px, 1160px); }
-  .hero { min-height: 620px; }
+  .hero { min-height: 860px; }
   .nav { height: 72px; }
   .hero-copy { padding-top: 60px; }
   .hero-copy h1 { font-size: 43px; letter-spacing: -2.8px; }
@@ -672,17 +699,46 @@ footer p { color: #92999a; font-size: 12px; }
   .product-stage {
     bottom: 3px;
     width: calc(100vw - 24px);
-    height: 240px;
-    gap: 5px;
-    padding: 30px 8px 62px;
+    height: 360px;
+    grid-template-rows: repeat(2, 136px);
+    gap: 8px 6px;
+    padding: 16px 8px 64px;
   }
-  .stage-card { height: 115px; border-radius: 9px; }
+  .stage-card {
+    height: 128px;
+    padding: 8px;
+    border-radius: 9px;
+  }
+  .stage-card:nth-child(1),
+  .stage-card:nth-child(5) { transform: translateY(9px) rotateZ(-8deg) rotateY(8deg); }
   .stage-card:nth-child(2),
-  .stage-card:nth-child(7) { display: none; }
-  .stage-card:nth-child(3) { transform: translateY(5px) rotateZ(-5deg) rotateY(6deg); }
-  .stage-card:nth-child(4) { transform: translateY(-5px) scale(1.04); }
-  .stage-card:nth-child(5) { transform: translateY(-5px) rotateZ(5deg) rotateY(-6deg); }
-  .stage-card:nth-child(6) { transform: translateY(5px) rotateZ(8deg) rotateY(-8deg); }
+  .stage-card:nth-child(6) { z-index: 3; transform: translateY(-5px) rotateZ(-3deg) rotateY(3deg); }
+  .stage-card:nth-child(3),
+  .stage-card:nth-child(7) { z-index: 3; transform: translateY(-5px) rotateZ(3deg) rotateY(-3deg); }
+  .stage-card:nth-child(4),
+  .stage-card:nth-child(8) { transform: translateY(9px) rotateZ(8deg) rotateY(-8deg); }
+  .mini-brand, .mini-header { font-size: 7px; }
+  .mini-list { gap: 5px; margin-top: 12px; }
+  .mini-list i { height: 7px; }
+  .mini-bars { gap: 5px; margin-top: 12px; }
+  .mini-bars i { height: 6px; }
+  .person-name { left: 5px; bottom: 22px; font-size: 6px; }
+  .person-metrics { padding: 4px 1px; font-size: 6px; }
+  .card-dashboard .mini-header { font-size: 7px; }
+  .card-dashboard .mini-header span { font-size: 6px; }
+  .card-dashboard .line-chart { height: 56px; margin-top: 8px; }
+  .mini-top span { font-size: 7px; }
+  .mini-top small, .mini-grid b, .mini-grid small { font-size: 6px; }
+  .mini-grid { grid-template-columns: 25px 1fr; gap: 2px; height: 64px; }
+  .ring { width: 22px; height: 22px; border-width: 4px; }
+  .automation-icon { width: 20px; height: 20px; margin-bottom: 5px; font-size: 14px; }
+  .automation-copy b { font-size: 7px; }
+  .automation-copy small { font-size: 6px; }
+  .data-title { font-size: 7px; }
+  .data-sub { margin-top: 4px; font-size: 6px; }
+  .data-value { margin-top: 14px; font-size: 9px; }
+  .data-value span { font-size: 6px; }
+  .cloud-icon { margin-bottom: 5px; font-size: 22px; }
   .cloud { width: 470px; height: 230px; bottom: -125px; filter: blur(8px); }
   .cloud-left { left: -255px; }
   .cloud-right { right: -260px; }
