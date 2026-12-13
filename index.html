@@ -26,13 +26,25 @@
         </button>
 
         <div class="nav-links" id="nav-links">
-          <a class="active" href="#home">Home</a>
-          <a href="#services">Services</a>
-          <a href="#work">Our work</a>
+          <a class="active" href="index.html">Home</a>
+          <details class="nav-dropdown">
+            <summary class="nav-dropdown-toggle" aria-controls="services-menu">
+              Services <span class="chevron" aria-hidden="true">⌄</span>
+            </summary>
+            <div class="dropdown-menu" id="services-menu" aria-label="Services">
+              <a href="web-design.html">Web design</a>
+              <a href="ecommerce-websites.html">Ecommerce websites</a>
+              <a href="cv.html">CV</a>
+              <a href="seo.html">SEO</a>
+              <a href="graphic-design.html">Graphic design</a>
+            </div>
+          </details>
+          <a href="recent-work.html">Portfolio</a>
+          <a href="blog.html">Blog</a>
           <a href="#process">Process</a>
         </div>
 
-        <a class="template-button" href="#contact">Let's talk</a>
+        <a class="template-button" href="contact-us.html">Let's talk</a>
       </nav>
 
       <div class="hero-copy container">
@@ -209,37 +221,37 @@
         <p>One practical partner across software, IT, cloud, data, and business systems—designed around the way your organization works.</p>
       </div>
       <div class="service-grid" id="services">
-        <article>
+        <article id="software-development">
           <span>01</span>
           <h3>Software development</h3>
           <p>Websites, mobile apps, custom software, SaaS platforms, APIs, and e-commerce solutions.</p>
           <a href="#contact" aria-label="Learn about software development">↗</a>
         </article>
-        <article>
+        <article id="ai-automation">
           <span>02</span>
           <h3>AI &amp; automation</h3>
           <p>AI integration, chatbots, and automated workflows that reduce repetitive work and improve service.</p>
           <a href="#contact" aria-label="Learn about AI and automation">↗</a>
         </article>
-        <article>
+        <article id="it-solutions">
           <span>03</span>
           <h3>IT solutions</h3>
           <p>Technical support, IT consultancy, networks, infrastructure, and dependable systems maintenance.</p>
           <a href="#contact" aria-label="Learn about IT solutions">↗</a>
         </article>
-        <article>
+        <article id="cloud-security">
           <span>04</span>
           <h3>Cloud &amp; cybersecurity</h3>
           <p>Cloud setup and migration, DevOps, security configuration, data protection, and recovery planning.</p>
           <a href="#contact" aria-label="Learn about cloud and cybersecurity">↗</a>
         </article>
-        <article>
+        <article id="data-insights">
           <span>05</span>
           <h3>Data &amp; business intelligence</h3>
           <p>Power BI dashboards, analytics, automated reporting, and decision-ready business insights.</p>
           <a href="#contact" aria-label="Learn about data and business intelligence">↗</a>
         </article>
-        <article>
+        <article id="business-digitalization">
           <span>06</span>
           <h3>Business digitalization</h3>
           <p>ERP, CRM, POS, inventory, and integrated business systems tailored to your operations.</p>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Aeline to discuss a website, ecommerce, portfolio, SEO, or graphic design project.">
+  <title>Contact Aeline</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="inner-hero contact-hero">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="Aeline home"><span class="brand-mark" aria-hidden="true"><span></span><span></span></span><span>Aeline</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html">Home</a>
+        <details class="nav-dropdown">
+          <summary class="nav-dropdown-toggle" aria-controls="services-menu">Services <span class="chevron" aria-hidden="true">⌄</span></summary>
+          <div class="dropdown-menu" id="services-menu" aria-label="Services">
+            <a href="web-design.html">Web design</a><a href="ecommerce-websites.html">Ecommerce websites</a><a href="cv.html">CV</a><a href="seo.html">SEO</a><a href="graphic-design.html">Graphic design</a>
+          </div>
+        </details>
+        <a href="recent-work.html">Portfolio</a><a href="blog.html">Blog</a><a href="index.html#process">Process</a>
+      </div>
+      <a class="template-button" href="contact-us.html">Let's talk</a>
+    </nav>
+    <div class="inner-hero-content container simple">
+      <div class="inner-hero-copy">
+        <div class="page-kicker"><span></span> Contact</div>
+        <h1>Let's talk about what <span>comes next.</span></h1>
+        <p>Tell us what you’re working on, what you want to improve, or where you’re hoping to go. We’ll take it from there together.</p>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="contact-page container">
+      <div class="contact-details">
+        <div class="section-kicker"><span></span> Get in touch</div>
+        <h2>A good conversation<br><span>starts here.</span></h2>
+        <p>Share a few details about your project and we’ll help you figure out a practical next step.</p>
+        <a class="contact-method" href="tel:+254708715819"><span>Call us</span><strong>+254 708 715 819</strong><i aria-hidden="true">↗</i></a>
+        <div class="contact-method"><span>Based in</span><strong>Nairobi, Kenya · Working nationwide</strong></div>
+        <p class="contact-hours">Prefer WhatsApp? Send your project note using the form and continue the conversation there.</p>
+      </div>
+      <form class="contact-form" action="https://wa.me/254708715819" method="get" target="_blank">
+        <h2>Tell us a little about it.</h2>
+        <label for="contact-name">Your name</label>
+        <input id="contact-name" autocomplete="name" placeholder="How should we address you?" required>
+        <label for="contact-email">Email address</label>
+        <input id="contact-email" type="email" autocomplete="email" placeholder="you@company.com" required>
+        <label for="contact-service">What do you need help with?</label>
+        <select id="contact-service" required>
+          <option value="" selected disabled>Choose a service</option>
+          <option>Website design</option><option>Ecommerce website</option><option>CV or portfolio site</option><option>SEO</option><option>Graphic design</option><option>Something else</option>
+        </select>
+        <label for="contact-message">A few project details</label>
+        <textarea id="contact-message" rows="5" placeholder="What are you looking to create or improve?" required></textarea>
+        <input type="hidden" name="text" id="contact-whatsapp-message">
+        <button class="button button-lime" type="submit">Continue on WhatsApp <span aria-hidden="true">↗</span></button>
+        <p class="form-note">Your message opens in WhatsApp so you can review it before sending.</p>
+      </form>
+    </section>
+  </main>
+  <footer><div class="container footer-inner"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><span></span><span></span></span><span>Aeline</span></a><p>© 2026 Aeline. Built for your next chapter.</p></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
